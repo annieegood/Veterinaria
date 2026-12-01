@@ -5,7 +5,6 @@ Aplicación desarrollada en equipo en **Java** bajo el paradigma de Programació
 ## Características principales
 * **Gestión de consultas y citas (`HerramientasConsultas`):** Registro, programación y seguimiento de atención médica para mascotas.
 * **Control de expedientes y servicios:** Organización modular de clientes, pacientes y procedimientos clínicos.
-* **Manejo robusto de errores:** Implementación de excepciones personalizadas y bloques `try-catch` para validar entradas y operaciones de archivos.
 * **Estructuras de datos:** Uso de colecciones dinámicas (`ArrayList`, `HashMap`) y manejo de fechas con `LocalDateTime`.
 
 ## Tecnologías y herramientas
