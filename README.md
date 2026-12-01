@@ -11,7 +11,3 @@ Aplicación desarrollada en equipo en **Java** bajo el paradigma de Programació
 * **Lenguaje:** Java (JDK)
 * **Control de versiones:** Git y GitHub (desarrollo colaborativo)
 
-## Cómo ejecutar el proyecto
-1. Clona este repositorio:
-   ```bash
-   git clone [https://github.com/annieegood/](https://github.com/annieegood/)<nombre-de-tu-repo-veterinaria>.git
